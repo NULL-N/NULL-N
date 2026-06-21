@@ -23,7 +23,8 @@ An interactive web work that keeps the original composition out of the
 background by placing its stems inside the interaction itself. It shows both
 the work and the way it was made.
 
-- [Technical case study](https://github.com/NULL-N/null-n.com-portfolio)
+- [Visit null-n.com](https://null-n.com/)
+- [Technical case study](https://github.com/NULL-N/null-n.com-case-study)
 
 ## How I work
 
@@ -38,11 +39,6 @@ the work and the way it was made.
   criteria remain directed by NULL-N.
 - Difficult details are observed, tested, and corrected until they align with
   the work.
-
-## Links
-
-- [null-n.com](https://null-n.com/)
-- [NULL-N site — technical case study](https://github.com/NULL-N/null-n.com-portfolio)
 
 ---
 
