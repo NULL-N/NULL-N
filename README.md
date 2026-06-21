@@ -3,7 +3,8 @@
 **Sound × AI × Engineering.**
 
 音、音声AI、Webを横断して、体験として成立するものをつくる。
-署名はNULL-N。AIは、NULL-Nが方向と基準を定める制作工程における実装パートナーです。
+署名はNULL-N。
+AIは、NULL-Nが方向と基準を定める制作工程における実装パートナーです。
 
 **EN**<br>
 Working across sound, voice AI, and the web to make things that hold together
