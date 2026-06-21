@@ -24,14 +24,6 @@ the work and the way it was made.
 
 - [Technical case study](https://github.com/NULL-N/null-n.com-portfolio)
 
-### PulseLang
-
-人間の判断を中心に置く、音声・映像のための実行言語。現在も研究と実装を進めている。
-
-**EN**<br>
-A human-first execution language for sound and image. Active research and
-implementation are ongoing.
-
 ## How I work
 
 - 音、視覚、実装を別々に扱わず、ひとつの体験として設計する。
