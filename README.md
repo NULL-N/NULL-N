@@ -31,6 +31,25 @@ A movie information management web app built with PHP / MySQL / Docker. Implemen
 
 - [Repository](https://github.com/NULL-N/moviedb)
 
+### [NULL-N / practicase-light](https://github.com/NULL-N/practicase-light)
+
+コードを書く力を、今以上に現場で通用する力へ。
+
+PractiCase Light は、PHP / Docker によるチケット駆動型のエンジニア研修教材です。  
+20本のチケットを通して、環境構築、調査、実装、設計、SQL、レビューまで、開発現場に近い流れを手を動かしながら体験できるように設計しました。
+
+生成AIを実装パートナーとして活用しつつ、教材としての流れ、難易度設計、受け入れ基準、品質判断はNULL-Nが行いました。
+
+**EN**  
+From writing code to building software that holds up in real development work.
+
+PractiCase Light is a ticket-driven engineer training curriculum built with PHP / Docker.  
+Through 20 tickets, it lets learners experience a practical development flow including setup, investigation, implementation, design, SQL, and code review.
+
+Generative AI was used as an implementation partner, while NULL-N owned the curriculum flow, difficulty design, acceptance criteria, and quality judgment.
+
+- [Repository](https://github.com/NULL-N/practicase-light)
+
 ## How I work
 
 - 音、視覚、実装を別々に扱わず、ひとつの体験として設計する。
