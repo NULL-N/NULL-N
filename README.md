@@ -17,15 +17,6 @@ An interactive web work that keeps the original composition out of the backgroun
 
 ## Engineering practice
 
-### [NULL-N / moviedb](https://github.com/NULL-N/moviedb)
-
-PHP / MySQL / Docker による映画情報管理 Web アプリ。AI に頼らず自身の手で書き切ることを目的に実装。設計書(基本設計書・実装計画書・ER 図)と README、Docker環境一式を含む。
-
-**EN**
-A movie information management web app built with PHP / MySQL / Docker. Implemented entirely by hand without AI assistance, to verify and demonstrate fundamental engineering skills. Includes design documents (basic design, implementation plan, ER diagram), README, and a complete Docker setup.
-
-- [Repository](https://github.com/NULL-N/moviedb)
-
 ### [NULL-N / practicase-light](https://github.com/NULL-N/practicase-light)
 
 コードを書く力を、今以上に現場で通用する力へ。
